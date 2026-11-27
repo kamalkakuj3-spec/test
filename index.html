@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>আমাদের পণ্যসমূহ - Pikari Bazar</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background-color: #f5f5f7;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .container {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px 20px;
+    width: 85%;
+    max-width: 380px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    background: #ff6b00;
+  }
+  .logo-circle {
+    width: 60px; height: 60px;
+    background: #ff6b00;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+    animation: popIn 0.6s ease-out;
+  }
+  .title {
+    font-size: 22px; color: #222; margin-bottom: 5px; font-weight: 700;
+    animation: fadeInDown 0.8s ease;
+  }
+  .subtitle {
+    font-size: 12px; color: #888; margin-bottom: 25px;
+    letter-spacing: 1px; text-transform: uppercase; font-weight: 600;
+    animation: fadeInDown 1s ease;
+  }
+  .category-list {
+    list-style: none; text-align: left;
+    display: inline-block; width: 100%; padding: 0 10px;
+  }
+  .category-list li {
+    font-size: 15px; margin-bottom: 14px;
+    display: flex; align-items: center;
+    opacity: 0; transform: translateX(-20px);
+    animation: slideInRight 0.5s ease forwards;
+    position: relative;
+    padding: 14px 40px 14px 35px;
+    color: #444; font-weight: 500;
+    background: #f9f9f9; border-radius: 10px;
+    transition: 0.3s; cursor: pointer;
+  }
+  .category-list li::before {
+    content: '◆';
+    position: absolute; left: 15px;
+    color: #ff6b00; font-size: 12px;
+  }
+  .category-list li::after {
+    content: '›';
+    position: absolute; right: 15px;
+    font-size: 22px; color: #bbb; font-weight: 700;
+  }
+  .category-list li:active {
+    background: #fff3e0; color: #ff6b00;
+    transform: translateX(5px);
+    box-shadow: 0 2px 8px rgba(255, 107, 0, 0.15);
+  }
+  .category-list li:nth-child(1) { animation-delay: 0.3s; }
+  .category-list li:nth-child(2) { animation-delay: 0.45s; }
+  .category-list li:nth-child(3) { animation-delay: 0.6s; }
+  .category-list li:nth-child(4) { animation-delay: 0.75s; }
+  .category-list li:nth-child(5) { animation-delay: 0.9s; }
+  @keyframes popIn {
+    0% { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes fadeInDown {
+    0% { transform: translateY(-15px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes slideInRight {
+    0% { transform: translateX(-20px); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="logo-circle">PB</div>
+    <h1 class="title">আমাদের পণ্যসমূহ</h1>
+    <div class="subtitle">Pikari Bazar</div>
+
+    <ul class="category-list" id="categoryList">
+      <li onclick="location.href='mobile accessories.html'">মোবাইল এক্সেসরিজ</li>
+      <li onclick="location.href='electronics.html'">ইলেকট্রনিক্স এক্সেসরিজ</li>
+      <li onclick="location.href='jewellery.html'">ইমিটেশন জুয়েলারি</li>
+      <li onclick="location.href='bag.html'">ব্যাগ</li>
+      <li onclick="location.href='stationary.html'">স্টেশনারি এক্সেসরিজ</li>
+    </ul>
+  </div>
+
+</body>
+</html>
